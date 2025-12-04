@@ -17,6 +17,8 @@ Criar uma imagem Docker que:
 
 ### Executar a imagem do Docker Hub
 
+[Link dockerhub](https://hub.docker.com/r/bpierrii/fullcycle)
+
 ```bash
 docker run bpierrii/fullcycle:latest
 ```
